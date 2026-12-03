@@ -505,3 +505,12 @@ img.thumb { width: 100%; height: auto; object-fit: cover; background: #000; }
   max-width: 640px;
   margin: 40px 0 0;
 }
+
+/* ---------- Spec-ad notes under a work card ---------- */
+
+.work-note {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin: 10px 0 0;
+}
